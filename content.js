@@ -5,7 +5,7 @@ window.batteryData = {
     {
       no: 1,
       label: "Manufacturer name",
-      value: "NINGBO NUOYANG ELECTRICAL TECHNOLOGY CO., LTD"
+      value: "NINGBO UNIX TECHNOLOGY CO., LTD"
     },
     {
       no: 2,
